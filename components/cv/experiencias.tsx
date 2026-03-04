@@ -47,6 +47,11 @@ export function Experiencias() {
         plataforma="Nano Course - Fiap"
         descricao={"Curso completo sobre desenvolvimento iOS."}
       />
+      <CursoItem
+        titulo="Banco de Dados Oracle"
+        plataforma="Nano Course - Fiap"
+        descricao={"Estou finalizando este curso de Banco de Dados Oracle."}
+      />
     </CVSection>
   )
 }
