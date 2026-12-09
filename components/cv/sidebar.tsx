@@ -62,7 +62,6 @@ export function CVSidebar() {
           <ul className="flex flex-col gap-2 text-sm text-sidebar-fg/80">
             <li>Desenvolvimento Web</li>
             <li>{"Intelig\u00eancia Artificial"}</li>
-            <li>{"Programa\u00e7\u00e3o Competitiva"}</li>
           </ul>
         </SidebarSection>
       </div>
@@ -71,7 +70,7 @@ export function CVSidebar() {
       <div className="relative z-10 mt-auto w-full">
         <div className="h-px w-full bg-gradient-to-r from-transparent via-primary/40 to-transparent" />
         <p className="mt-3 text-center font-mono text-[10px] text-primary/40 tracking-widest">
-          {'v2026.03'}
+          {'v2026.12'}
         </p>
       </div>
     </aside>
